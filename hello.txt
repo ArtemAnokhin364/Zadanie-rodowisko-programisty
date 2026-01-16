@@ -1,1 +1,3 @@
 Hej, to moj pierwszy plik!
+
+Ten tekst jest dodany w nowym branchu feature/add-more-text
